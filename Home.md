@@ -12,9 +12,9 @@ Using randomized length dataset (50 tokens to 1024 tokens max)
 * xformers enabled
 * Steps: 753
 
-Ran on a single 3090
+Hardware: Single 3090
 
-### Test 1 - Group by length (83.14%) 
+### Test 1 - Group by length (83.14% max VRAM) 
 
 Mem usage: 20,197 MB
 
@@ -23,7 +23,7 @@ Total Time: 2:25h
 Loss: 0.8079
 
 
-### Test 2 - Not grouped (94.9% max usage)
+### Test 2 - Not grouped (94.9% max VRAM usage)
 
 Mem Usage: 23,075 MB
 
