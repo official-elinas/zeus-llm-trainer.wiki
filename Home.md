@@ -31,5 +31,13 @@ Total Time: 4h (nearly exact)
 
 Loss: 0.9109
 
+Savings by using `group_by_length`
+ * 13.4% less VRAM usage
+ * 56% faster
+ * 12% lower loss 
 
 **Based on these results, grouping by length should always be used.**
+
+
+## xformers
+
