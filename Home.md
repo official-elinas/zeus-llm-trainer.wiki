@@ -18,7 +18,7 @@ Hardware: Single 3090
 
 Mem usage: 20,197 MB
 
-Total Time: 2:25h
+Total Time: 2h25m
 
 Loss: 0.8079
 
@@ -27,7 +27,7 @@ Loss: 0.8079
 
 Mem Usage: 23,075 MB
 
-Total Time: 4h
+Total Time: 4h (nearly exact)
 
 Loss: 0.9109
 
